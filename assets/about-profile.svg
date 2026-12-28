@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="830" height="522" viewBox="35 35 830 522" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="592" viewBox="0 0 900 592" role="img" aria-labelledby="title">
 <title id="title">About Rizaldy Wahyu Pratama</title>
-<rect x="36" y="36" width="828" height="520" rx="12" fill="none" stroke="#4fbf6b" stroke-width="2"/>
-<path d="M60 370H840" stroke="#4fbf6b" stroke-width="1.5"/>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#08301c"/><stop offset=".92" stop-color="#1a7040"/><stop offset="1" stop-color="#9dffae"/></linearGradient></defs>
+<rect width="900" height="592" rx="20" fill="url(#bg)"/>
+<rect x="36" y="36" width="828" height="520" rx="12" fill="none" stroke="#c9ffd2" stroke-opacity=".6" stroke-width="2"/>
+<path d="M60 370H840" stroke="#c9ffd2" stroke-opacity=".6" stroke-width="1.5"/>
 <g font-family="Consolas,Menlo,'Liberation Mono',monospace" font-size="21" fill="#ffffff">
 <text x="60" y="76">profile = {</text>
 <text x="106" y="106"><tspan fill="#d9ffc2" font-weight="700">"name"</tspan>: <tspan fill="#a9f5b5">"Rizaldy Wahyu Pratama"</tspan>,</text>
