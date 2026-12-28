@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="592" viewBox="0 0 900 592" role="img" aria-labelledby="title">
+<title id="title">About Rizaldy Wahyu Pratama</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#08301c"/><stop offset=".5" stop-color="#1a7040"/><stop offset=".935" stop-color="#46a267"/><stop offset="1" stop-color="#9dffae"/></linearGradient></defs>
+<rect width="900" height="592" rx="20" fill="url(#bg)"/>
+<defs><filter id="sh" x="-5%" y="-20%" width="110%" height="150%"><feDropShadow dx="0" dy="1" stdDeviation="1.4" flood-color="#08301c" flood-opacity=".6"/></filter></defs>
+<rect x="36" y="36" width="828" height="520" rx="12" fill="none" stroke="#d9ffe0" stroke-opacity=".7" stroke-width="2"/>
+<path d="M60 370H840" stroke="#d9ffe0" stroke-opacity=".7" stroke-width="1.5"/>
+<g font-family="Consolas,Menlo,'Liberation Mono',monospace" font-size="19.5" fill="#ffffff">
+<text x="60" y="76">profile = {</text>
+<text x="102" y="106"><tspan fill="#d9ffc2" font-weight="700">"name"</tspan>: <tspan fill="#c9ffd2">"Rizaldy Wahyu Pratama"</tspan>,</text>
+<text x="102" y="136"><tspan fill="#d9ffc2" font-weight="700">"call_me"</tspan>: <tspan fill="#c9ffd2">"Rizal"</tspan>,</text>
+<text x="102" y="166"><tspan fill="#d9ffc2" font-weight="700">"role"</tspan>: <tspan fill="#c9ffd2">"Computer Science Student"</tspan>,</text>
+<text x="102" y="196"><tspan fill="#d9ffc2" font-weight="700">"interests"</tspan>: [</text>
+<text x="144" y="226"><tspan fill="#c9ffd2">"Data Science"</tspan>,</text>
+<text x="144" y="256"><tspan fill="#c9ffd2">"Machine Learning"</tspan>,</text>
+<text x="144" y="286"><tspan fill="#c9ffd2">"Algorithm Programming and Data Structure"</tspan>,</text>
+<text x="102" y="316">],</text>
+<text x="60" y="346">}</text>
+</g>
+<g font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="25.2" font-weight="600" fill="#ffffff" filter="url(#sh)">
+<text x="60" y="412" word-spacing="5.07" textLength="780">I'm Rizal, a Computer Science student interested in data science,</text>
+<text x="60" y="449" word-spacing="2.24" textLength="780">machine learning, algorithm programming and data structures. I'm</text>
+<text x="60" y="486" word-spacing="4.25" textLength="780">curious by nature: when I come across something new, I want to</text>
+<text x="60" y="523" word-spacing="0.87" textLength="780">know how it works and why, and I keep asking until it makes sense.</text>
+</g>
+</svg>
