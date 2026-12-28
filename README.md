@@ -11,3 +11,10 @@
 ## Additional
 
 <img src="assets/my-interests.svg" width="100%" alt="A constellation linking Rizal to Algorithm, Games, Chess, AI and Stock Trading.">
+
+## Contribution Graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rizaldywahyupratamab23-commits/rizaldywahyupratamab23-commits/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/rizaldywahyupratamab23-commits/rizaldywahyupratamab23-commits/output/snake-light.svg" width="100%" alt="A snake eating the squares of Rizal's GitHub contribution graph.">
+</picture>
