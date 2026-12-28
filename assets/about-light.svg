@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="522" viewBox="35 35 830 522" role="img" aria-labelledby="title">
+<title id="title">About Rizaldy Wahyu Pratama</title>
+<rect x="36" y="36" width="828" height="520" rx="12" fill="none" stroke="#2f9a52" stroke-width="2"/>
+<path d="M60 370H840" stroke="#2f9a52" stroke-width="1.5"/>
+<g font-family="Consolas,Menlo,'Liberation Mono',monospace" font-size="21" fill="#0b3b1e">
+<text x="60" y="76">profile = {</text>
+<text x="106" y="106"><tspan fill="#17643a" font-weight="700">"name"</tspan>: <tspan fill="#147a3f">"Rizaldy Wahyu Pratama"</tspan>,</text>
+<text x="106" y="136"><tspan fill="#17643a" font-weight="700">"call_me"</tspan>: <tspan fill="#147a3f">"Rizal"</tspan>,</text>
+<text x="106" y="166"><tspan fill="#17643a" font-weight="700">"role"</tspan>: <tspan fill="#147a3f">"Computer Science Student"</tspan>,</text>
+<text x="106" y="196"><tspan fill="#17643a" font-weight="700">"interests"</tspan>: [</text>
+<text x="152" y="226"><tspan fill="#147a3f">"Data Science"</tspan>,</text>
+<text x="152" y="256"><tspan fill="#147a3f">"Machine Learning"</tspan>,</text>
+<text x="152" y="286"><tspan fill="#147a3f">"Algorithm Programming and Data Structure"</tspan>,</text>
+<text x="106" y="316">],</text>
+<text x="60" y="346">}</text>
+</g>
+<g font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="25.2" font-weight="600" fill="#0b3b1e">
+<text x="60" y="412" word-spacing="5.07" textLength="780">I'm Rizal, a Computer Science student interested in data science,</text>
+<text x="60" y="449" word-spacing="2.24" textLength="780">machine learning, algorithm programming and data structures. I'm</text>
+<text x="60" y="486" word-spacing="4.25" textLength="780">curious by nature: when I come across something new, I want to</text>
+<text x="60" y="523" word-spacing="0.87" textLength="780">know how it works and why, and I keep asking until it makes sense.</text>
+</g>
+</svg>
