@@ -10,4 +10,4 @@
 
 ## Additional
 
-<img src="assets/interests.svg" width="100%" alt="A constellation linking Rizal to Algorithm, Games, Chess, AI and US Stocks.">
+<img src="assets/my-interests.svg" width="100%" alt="A constellation linking Rizal to Algorithm, Games, Chess, AI and Stock Trading.">
