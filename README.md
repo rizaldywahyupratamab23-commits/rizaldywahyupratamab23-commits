@@ -2,7 +2,7 @@
 
 ## About Me
 
-<img src="assets/about.svg" width="100%" alt="Name: Rizaldy Wahyu Pratama. Call me: Rizal. Role: Computer Science Student. Interests: Data Science, Machine Learning, Algorithm Programming and Data Structure. I'm Rizal, a Computer Science student interested in data science, machine learning, algorithm programming and data structures. My repositories are where I put those topics into practice.">
+<img src="assets/about-me.svg" width="100%" alt="Name: Rizaldy Wahyu Pratama. Call me: Rizal. Role: Computer Science Student. Interests: Data Science, Machine Learning, Algorithm Programming and Data Structure. I'm Rizal, a Computer Science student interested in data science, machine learning, algorithm programming and data structures. I'm curious by nature: when I come across something new, I want to know how it works and why, and I keep asking until it makes sense.">
 
 ## Tech Stack
 
@@ -10,4 +10,4 @@
 
 ## Additional
 
-<img src="assets/interests-constellation.svg" width="100%" alt="A constellation linking Rizal to Algorithm, Games, Chess and AI.">
+<img src="assets/interests.svg" width="100%" alt="A constellation linking Rizal to Algorithm, Games, Chess, AI and US Stocks.">
