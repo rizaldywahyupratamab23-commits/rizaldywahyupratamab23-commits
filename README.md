@@ -2,23 +2,12 @@
 
 ## About Me
 
-```python
-profile = {
-    "name": "Rizaldy Wahyu Pratama",
-    "call_me": "Rizal",
-    "role": "Computer Science Student",
-    "interests": [
-        "Data Science",
-        "Machine Learning",
-        "Algorithm Programming and Data Structure",
-    ],
-}
-```
+<img src="assets/about.svg" width="100%" alt="Name: Rizaldy Wahyu Pratama. Call me: Rizal. Role: Computer Science Student. Interests: Data Science, Machine Learning, Algorithm Programming and Data Structure. I'm Rizal, a Computer Science student interested in data science, machine learning, algorithm programming and data structures. My repositories are where I put those topics into practice.">
 
-I'm Rizal, a Computer Science student interested in data science, machine learning, algorithm programming and data structures. My repositories are where I put those topics into practice:
-
-- [**Titanic Survival Prediction**](https://github.com/rizaldywahyupratamab23-commits/titanic-survival-prediction) compares six classification models, from Logistic Regression to Stacking.
-- [**Netflix Recommendation System**](https://github.com/rizaldywahyupratamab23-commits/netflix-recommendation-system) suggests titles with TF-IDF and cosine similarity.
+<p align="center">
+  <a href="https://github.com/rizaldywahyupratamab23-commits/titanic-survival-prediction"><img src="assets/project-titanic.svg" width="49%" alt="Titanic Survival Prediction: Compares six classification models, from Logistic Regression to Stacking."></a>
+  <a href="https://github.com/rizaldywahyupratamab23-commits/netflix-recommendation-system"><img src="assets/project-netflix.svg" width="49%" alt="Netflix Recommendation System: Suggests titles with TF-IDF and cosine similarity."></a>
+</p>
 
 ## Tech Stack
 
